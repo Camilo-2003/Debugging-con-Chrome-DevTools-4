@@ -10,7 +10,7 @@ function inputsAreEmpty() {
     return true;
   } else {
     return false;
-  }
+  } 
 }
 function updateLabel() {
   var addend1 = getNumber1();
